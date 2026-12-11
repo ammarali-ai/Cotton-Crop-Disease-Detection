@@ -1,0 +1,298 @@
+{
+  "method": "SHA-256 (byte-identical), pHash (64-bit, imagehash 4.3) Hamming distance, ImageNet EfficientNet-B0 embedding cosine, and ORB+RANSAC inliers against the 100 most similar TRAIN images",
+  "val_close_pairs_le_12": [],
+  "val_top_cosine_pairs": [
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00047.jpg",
+      "nearest_train": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00043.jpg",
+      "cosine": 0.94
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00904.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00884.jpg",
+      "cosine": 0.9308
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00675.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00664.jpg",
+      "cosine": 0.9239
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01448.jpg",
+      "nearest_train": "images/Bacterial_Blight/Bacterial_Blight_01406.jpg",
+      "cosine": 0.9231
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00907.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00661.jpg",
+      "cosine": 0.9223
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00880.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00887.jpg",
+      "cosine": 0.9172
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00320.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00322.jpg",
+      "cosine": 0.9169
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00676.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00663.jpg",
+      "cosine": 0.9162
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00870.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00786.jpg",
+      "cosine": 0.9159
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00899.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00831.jpg",
+      "cosine": 0.9109
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00173.jpg",
+      "nearest_train": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00043.jpg",
+      "cosine": 0.9108
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02046.jpg",
+      "nearest_train": "images/Leaf_Redding/Leaf_Redding_01569.jpg",
+      "cosine": 0.9103
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00696.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00692.jpg",
+      "cosine": 0.9093
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01151.jpg",
+      "nearest_train": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00963.jpg",
+      "cosine": 0.9082
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00816.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00721.jpg",
+      "cosine": 0.9079
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00906.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00666.jpg",
+      "cosine": 0.9063
+    }
+  ],
+  "val": {
+    "n": 328,
+    "byte_identical_to_train": 0,
+    "max_embedding_cosine_to_train": 0.94,
+    "embedding_cosine_ge_0.92": 5,
+    "phash_distance_le_0": 0,
+    "phash_distance_le_4": 0,
+    "phash_distance_le_8": 0,
+    "phash_distance_le_12": 0,
+    "min_distance": 14,
+    "median_distance": 18.0,
+    "orb_pairs_checked": 32800,
+    "orb_max_inliers_to_train": 30,
+    "orb_inliers_ge_20": 8,
+    "orb_inliers_ge_15": 39,
+    "orb_median_of_max_inliers": 9.0
+  },
+  "test_close_pairs_le_12": [],
+  "test_top_cosine_pairs": [
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00700.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00859.jpg",
+      "cosine": 0.934
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00768.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00804.jpg",
+      "cosine": 0.922
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00707.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00689.jpg",
+      "cosine": 0.9211
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00662.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00849.jpg",
+      "cosine": 0.9171
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00714.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00872.jpg",
+      "cosine": 0.9137
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00835.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00820.jpg",
+      "cosine": 0.9127
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00423.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00418.jpg",
+      "cosine": 0.909
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00235.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00646.jpg",
+      "cosine": 0.9073
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00860.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00871.jpg",
+      "cosine": 0.9073
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00757.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00834.jpg",
+      "cosine": 0.9063
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00571.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00330.jpg",
+      "cosine": 0.9007
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00690.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00699.jpg",
+      "cosine": 0.9002
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00810.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00771.jpg",
+      "cosine": 0.898
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00244.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00597.jpg",
+      "cosine": 0.898
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00703.jpg",
+      "nearest_train": "images/Healthy_Leaf/Healthy_Leaf_00669.jpg",
+      "cosine": 0.8956
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00329.jpg",
+      "nearest_train": "images/Curl_Virus/Curl_Virus_00247.jpg",
+      "cosine": 0.8946
+    }
+  ],
+  "test": {
+    "n": 310,
+    "byte_identical_to_train": 0,
+    "max_embedding_cosine_to_train": 0.934,
+    "embedding_cosine_ge_0.92": 3,
+    "phash_distance_le_0": 0,
+    "phash_distance_le_4": 0,
+    "phash_distance_le_8": 0,
+    "phash_distance_le_12": 0,
+    "min_distance": 14,
+    "median_distance": 18.0,
+    "orb_pairs_checked": 31000,
+    "orb_max_inliers_to_train": 31,
+    "orb_inliers_ge_20": 4,
+    "orb_inliers_ge_15": 35,
+    "orb_median_of_max_inliers": 8.0
+  },
+  "val_flagged_orb_ge_15": [
+    "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00013.jpg",
+    "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00025.jpg",
+    "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00219.jpg",
+    "images/Curl_Virus/Curl_Virus_00226.jpg",
+    "images/Curl_Virus/Curl_Virus_00279.jpg",
+    "images/Curl_Virus/Curl_Virus_00378.jpg",
+    "images/Curl_Virus/Curl_Virus_00535.jpg",
+    "images/Curl_Virus/Curl_Virus_00536.jpg",
+    "images/Curl_Virus/Curl_Virus_00544.jpg",
+    "images/Curl_Virus/Curl_Virus_00580.jpg",
+    "images/Curl_Virus/Curl_Virus_00602.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00732.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00741.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00787.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00802.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00825.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00870.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00880.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00908.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00914.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01157.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01161.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01163.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01174.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01180.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01325.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01358.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01482.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01504.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01509.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01532.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01542.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01651.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01664.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01704.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01777.jpg",
+    "images/Leaf_Redding/Leaf_Redding_02010.jpg",
+    "images/Leaf_Redding/Leaf_Redding_02031.jpg",
+    "images/Leaf_Redding/Leaf_Redding_02089.jpg"
+  ],
+  "val_flagged_orb_ge_20": [
+    "images/Curl_Virus/Curl_Virus_00544.jpg",
+    "images/Curl_Virus/Curl_Virus_00580.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00870.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00908.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01163.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01180.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01358.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01504.jpg"
+  ],
+  "test_flagged_orb_ge_15": [
+    "images/Curl_Virus/Curl_Virus_00360.jpg",
+    "images/Curl_Virus/Curl_Virus_00402.jpg",
+    "images/Curl_Virus/Curl_Virus_00423.jpg",
+    "images/Curl_Virus/Curl_Virus_00424.jpg",
+    "images/Curl_Virus/Curl_Virus_00441.jpg",
+    "images/Curl_Virus/Curl_Virus_00487.jpg",
+    "images/Curl_Virus/Curl_Virus_00556.jpg",
+    "images/Curl_Virus/Curl_Virus_00571.jpg",
+    "images/Curl_Virus/Curl_Virus_00619.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00700.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00714.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00827.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00874.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00902.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01001.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01037.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01082.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01092.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01121.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01143.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01160.jpg",
+    "images/Bacterial_Blight/Bacterial_Blight_01309.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01575.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01581.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01586.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01595.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01623.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01663.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01669.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01728.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01744.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01825.jpg",
+    "images/Leaf_Redding/Leaf_Redding_01928.jpg",
+    "images/Leaf_Redding/Leaf_Redding_02033.jpg",
+    "images/Leaf_Redding/Leaf_Redding_02125.jpg"
+  ],
+  "test_flagged_orb_ge_20": [
+    "images/Healthy_Leaf/Healthy_Leaf_00700.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00874.jpg",
+    "images/Healthy_Leaf/Healthy_Leaf_00902.jpg",
+    "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01121.jpg"
+  ],
+  "group_overlap_between_splits": 0
+}

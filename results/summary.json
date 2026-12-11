@@ -1,0 +1,206 @@
+{
+  "selection_rule": "final model = highest mean validation accuracy on the leaf-grouped split",
+  "final_model": "convnext_tiny",
+  "rows": [
+    {
+      "split": "group",
+      "model": "convnext_tiny",
+      "runs": [
+        "convnext_tiny_seed1",
+        "convnext_tiny_seed2",
+        "convnext_tiny_seed42"
+      ],
+      "n_seeds": 3,
+      "val_accuracy_mean": 0.9268292784690857,
+      "test_accuracy_mean": 0.935483870967742,
+      "test_accuracy_std": 0.02519435379324726,
+      "test_macro_f1_mean": 0.9386536923051455,
+      "test_macro_f1_std": 0.024176146297607747,
+      "test_accuracy_95ci_first_run": [
+        0.9225806451612903,
+        0.9709677419354839
+      ],
+      "test_accuracy_per_run": [
+        0.9483870967741935,
+        0.9064516129032258,
+        0.9516129032258065
+      ],
+      "test_accuracy_without_orb_ge_20": 0.934640522875817,
+      "test_accuracy_without_orb_ge_15": 0.9357575757575758,
+      "n_test_without_orb_ge_20": 306,
+      "n_test_without_orb_ge_15": 275
+    },
+    {
+      "split": "group",
+      "model": "efficientnet_b0",
+      "runs": [
+        "efficientnet_b0_seed1",
+        "efficientnet_b0_seed2",
+        "efficientnet_b0_seed42"
+      ],
+      "n_seeds": 3,
+      "val_accuracy_mean": 0.9136178890864054,
+      "test_accuracy_mean": 0.878494623655914,
+      "test_accuracy_std": 0.021478477801546405,
+      "test_macro_f1_mean": 0.8641808451948453,
+      "test_macro_f1_std": 0.026890270718432155,
+      "test_accuracy_95ci_first_run": [
+        0.8483870967741935,
+        0.9161290322580645
+      ],
+      "test_accuracy_per_run": [
+        0.8838709677419355,
+        0.896774193548387,
+        0.8548387096774194
+      ],
+      "test_accuracy_without_orb_ge_20": 0.8769063180827886,
+      "test_accuracy_without_orb_ge_15": 0.8727272727272727,
+      "n_test_without_orb_ge_20": 306,
+      "n_test_without_orb_ge_15": 275
+    },
+    {
+      "split": "group",
+      "model": "random_forest",
+      "runs": [
+        "random_forest"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.7317073170731707,
+      "test_accuracy_mean": 0.6548387096774193,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.641915679295532,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.6,
+        0.7032258064516129
+      ],
+      "test_accuracy_per_run": [
+        0.6548387096774193
+      ],
+      "test_accuracy_without_orb_ge_20": 0.6535947712418301,
+      "test_accuracy_without_orb_ge_15": 0.6436363636363637,
+      "n_test_without_orb_ge_20": 306,
+      "n_test_without_orb_ge_15": 275
+    },
+    {
+      "split": "group",
+      "model": "scratch_cnn",
+      "runs": [
+        "scratch_cnn_seed42"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.7134146094322205,
+      "test_accuracy_mean": 0.7,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.6698268222077745,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.6419354838709678,
+        0.7483870967741936
+      ],
+      "test_accuracy_per_run": [
+        0.7
+      ],
+      "test_accuracy_without_orb_ge_20": 0.696078431372549,
+      "test_accuracy_without_orb_ge_15": 0.6909090909090909,
+      "n_test_without_orb_ge_20": 306,
+      "n_test_without_orb_ge_15": 275
+    },
+    {
+      "split": "group",
+      "model": "svm",
+      "runs": [
+        "svm"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.6067073170731707,
+      "test_accuracy_mean": 0.6096774193548387,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.5333872458259551,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.5516129032258065,
+        0.6580645161290323
+      ],
+      "test_accuracy_per_run": [
+        0.6096774193548387
+      ],
+      "test_accuracy_without_orb_ge_20": 0.6111111111111112,
+      "test_accuracy_without_orb_ge_15": 0.5890909090909091,
+      "n_test_without_orb_ge_20": 306,
+      "n_test_without_orb_ge_15": 275
+    },
+    {
+      "split": "naive",
+      "model": "efficientnet_b0",
+      "runs": [
+        "efficientnet_b0_naive_seed42"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.9874607920646667,
+      "test_accuracy_mean": 0.9843260188087775,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.9834336062907492,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.9686520376175548,
+        0.9968652037617555
+      ],
+      "test_accuracy_per_run": [
+        0.9843260188087775
+      ],
+      "test_accuracy_without_orb_ge_20": null,
+      "test_accuracy_without_orb_ge_15": null,
+      "n_test_without_orb_ge_20": null,
+      "n_test_without_orb_ge_15": null
+    },
+    {
+      "split": "naive",
+      "model": "random_forest",
+      "runs": [
+        "random_forest_naive"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.8652037617554859,
+      "test_accuracy_mean": 0.8463949843260188,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.8492335702564476,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.8056426332288401,
+        0.8840125391849529
+      ],
+      "test_accuracy_per_run": [
+        0.8463949843260188
+      ],
+      "test_accuracy_without_orb_ge_20": null,
+      "test_accuracy_without_orb_ge_15": null,
+      "n_test_without_orb_ge_20": null,
+      "n_test_without_orb_ge_15": null
+    },
+    {
+      "split": "naive",
+      "model": "svm",
+      "runs": [
+        "svm_naive"
+      ],
+      "n_seeds": 1,
+      "val_accuracy_mean": 0.7084639498432602,
+      "test_accuracy_mean": 0.7178683385579937,
+      "test_accuracy_std": null,
+      "test_macro_f1_mean": 0.6992201128986941,
+      "test_macro_f1_std": null,
+      "test_accuracy_95ci_first_run": [
+        0.6677115987460815,
+        0.7617554858934169
+      ],
+      "test_accuracy_per_run": [
+        0.7178683385579937
+      ],
+      "test_accuracy_without_orb_ge_20": null,
+      "test_accuracy_without_orb_ge_15": null,
+      "n_test_without_orb_ge_20": null,
+      "n_test_without_orb_ge_15": null
+    }
+  ]
+}

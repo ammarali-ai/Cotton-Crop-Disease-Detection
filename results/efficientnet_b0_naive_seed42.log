@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"epoch": 1, "train_loss": 2.0956480528997337, "val_loss": 0.6077366471290588, "val_accuracy": 0.8025078177452087, "minutes": 1.4}
+{"epoch": 2, "train_loss": 1.1542537937993589, "val_loss": 0.25982585549354553, "val_accuracy": 0.9090909361839294, "minutes": 2.6}
+{"epoch": 3, "train_loss": 0.794039135393889, "val_loss": 0.14884477853775024, "val_accuracy": 0.962382435798645, "minutes": 3.8}
+{"epoch": 4, "train_loss": 0.6630902031193608, "val_loss": 0.14989565312862396, "val_accuracy": 0.9717868566513062, "minutes": 5.0}
+{"epoch": 5, "train_loss": 0.6215062659719716, "val_loss": 0.13620434701442719, "val_accuracy": 0.9874607920646667, "minutes": 6.2}
+{"epoch": 6, "train_loss": 0.5810627859571705, "val_loss": 0.1402088850736618, "val_accuracy": 0.9843260049819946, "minutes": 7.4}
+{"epoch": 7, "train_loss": 0.5711296084134475, "val_loss": 0.14157573878765106, "val_accuracy": 0.9874607920646667, "minutes": 8.7}
+{"epoch": 8, "train_loss": 0.5682632404824962, "val_loss": 0.13469795882701874, "val_accuracy": 0.9874607920646667, "minutes": 9.9}
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+TEST efficientnet_b0_naive_seed42 acc 0.9843 macro-F1 0.9834

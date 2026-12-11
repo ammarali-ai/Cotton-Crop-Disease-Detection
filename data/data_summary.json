@@ -1,0 +1,108 @@
+{
+  "source": "SAR-CLD-2024 raw (Bishshash et al., Data in Brief 57:110913, 2024), CC BY 4.0, via Hugging Face Project-AgML/cotton_leaf_disease_classification_bangladesh_2 (raw config)",
+  "rows_in_source": 2137,
+  "exact_duplicates_removed_same_label": 0,
+  "conflicting_label_identical_files_removed": [
+    {
+      "row": 253,
+      "label": "Curl Virus"
+    },
+    {
+      "row": 256,
+      "label": "Curl Virus"
+    },
+    {
+      "row": 287,
+      "label": "Curl Virus"
+    },
+    {
+      "row": 291,
+      "label": "Curl Virus"
+    },
+    {
+      "row": 318,
+      "label": "Curl Virus"
+    },
+    {
+      "row": 723,
+      "label": "Healthy Leaf"
+    },
+    {
+      "row": 726,
+      "label": "Healthy Leaf"
+    },
+    {
+      "row": 736,
+      "label": "Healthy Leaf"
+    },
+    {
+      "row": 747,
+      "label": "Healthy Leaf"
+    },
+    {
+      "row": 824,
+      "label": "Healthy Leaf"
+    }
+  ],
+  "cross_label_near_duplicates_removed": 2,
+  "images_used": 2125,
+  "near_duplicate_threshold_phash_bits": 4,
+  "near_duplicate_pairs": 7,
+  "same_leaf_rule": "same group if pHash distance <= 12, OR ImageNet EfficientNet-B0 cosine >= 0.95, OR >= 20 ORB+RANSAC inliers (checked among each image's 100 most similar images); groups are transitive (connected components)",
+  "same_leaf_links": {
+    "orb_inliers": 3359,
+    "cosine": 56,
+    "phash": 97
+  },
+  "candidate_pairs_checked_with_orb": 151437,
+  "groups": 702,
+  "multi_image_groups": 292,
+  "images_in_multi_image_groups": 1715,
+  "largest_group": 78,
+  "cross_label_near_duplicate_pairs": [
+    [
+      "images/Leaf_Variegation/Leaf_Variegation_01201.jpg",
+      "images/Leaf_Redding/Leaf_Redding_02127.jpg",
+      2
+    ]
+  ],
+  "image_size_counts": {
+    "800x800": 2125
+  },
+  "split_counts": {
+    "train": {
+      "Bacterial Blight": 170,
+      "Curl Virus": 298,
+      "Healthy Leaf": 176,
+      "Herbicide Growth Damage": 206,
+      "Leaf Hopper Jassids": 146,
+      "Leaf Redding": 404,
+      "Leaf Variegation": 87
+    },
+    "val": {
+      "Bacterial Blight": 43,
+      "Curl Virus": 63,
+      "Healthy Leaf": 38,
+      "Herbicide Growth Damage": 34,
+      "Leaf Hopper Jassids": 47,
+      "Leaf Redding": 86,
+      "Leaf Variegation": 17
+    },
+    "test": {
+      "Bacterial Blight": 37,
+      "Curl Virus": 65,
+      "Healthy Leaf": 38,
+      "Herbicide Growth Damage": 40,
+      "Leaf Hopper Jassids": 32,
+      "Leaf Redding": 87,
+      "Leaf Variegation": 11
+    }
+  },
+  "split_totals": {
+    "train": 1487,
+    "val": 328,
+    "test": 310
+  },
+  "group_leakage_between_splits": 0,
+  "seed": 42
+}

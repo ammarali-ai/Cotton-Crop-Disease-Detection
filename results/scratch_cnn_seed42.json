@@ -1,0 +1,1824 @@
+{
+  "model": "scratch_cnn_seed42",
+  "arch": "scratch_cnn",
+  "pretrained": "none (random init)",
+  "params": {
+    "arch": "scratch_cnn",
+    "epochs": 18,
+    "lr": 0.002,
+    "wd": 0.05,
+    "bs": 32,
+    "img": 128,
+    "seed": 42,
+    "tag": "",
+    "data": "data",
+    "out": "results",
+    "models": "models",
+    "splits": "splits.csv"
+  },
+  "n_parameters": 1876199,
+  "best_epoch_by_val": 14,
+  "val_accuracy_at_best": 0.7134146094322205,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5420600875564243,
+      "val_loss": 1.5725442171096802,
+      "val_accuracy": 0.48170730471611023,
+      "minutes": 0.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.348923683166504,
+      "val_loss": 3.2224843502044678,
+      "val_accuracy": 0.2896341383457184,
+      "minutes": 1.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.393087775810905,
+      "val_loss": 1.5205451250076294,
+      "val_accuracy": 0.46341463923454285,
+      "minutes": 2.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2812554914018381,
+      "val_loss": 1.1786428689956665,
+      "val_accuracy": 0.6280487775802612,
+      "minutes": 3.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2374761752460315,
+      "val_loss": 1.1667660474777222,
+      "val_accuracy": 0.5243902206420898,
+      "minutes": 4.2
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.2254175064356432,
+      "val_loss": 1.513679027557373,
+      "val_accuracy": 0.4664634168148041,
+      "minutes": 5.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.1458846201067385,
+      "val_loss": 1.12919020652771,
+      "val_accuracy": 0.5701219439506531,
+      "minutes": 5.7
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.0857952548109966,
+      "val_loss": 1.1523935794830322,
+      "val_accuracy": 0.5975610017776489,
+      "minutes": 6.5
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.107897680738698,
+      "val_loss": 0.8961541652679443,
+      "val_accuracy": 0.6554877758026123,
+      "minutes": 7.4
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.0444720244925956,
+      "val_loss": 1.0242382287979126,
+      "val_accuracy": 0.6310975551605225,
+      "minutes": 8.2
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.0544127925582554,
+      "val_loss": 1.1355324983596802,
+      "val_accuracy": 0.5640243887901306,
+      "minutes": 9.1
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.004427487435548,
+      "val_loss": 0.9271655082702637,
+      "val_accuracy": 0.6890243887901306,
+      "minutes": 9.9
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.9536132669967153,
+      "val_loss": 0.9313646554946899,
+      "val_accuracy": 0.6310975551605225,
+      "minutes": 10.8
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.9327237204365109,
+      "val_loss": 0.7630428671836853,
+      "val_accuracy": 0.7134146094322205,
+      "minutes": 11.7
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.9080204432425292,
+      "val_loss": 0.8091291189193726,
+      "val_accuracy": 0.7012194991111755,
+      "minutes": 12.4
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.8977587689524111,
+      "val_loss": 0.8027323484420776,
+      "val_accuracy": 0.6829268336296082,
+      "minutes": 13.2
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.8810444046621737,
+      "val_loss": 0.7863112688064575,
+      "val_accuracy": 0.6859756112098694,
+      "minutes": 14.0
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.8599309960137242,
+      "val_loss": 0.8020619750022888,
+      "val_accuracy": 0.6951219439506531,
+      "minutes": 14.8
+    }
+  ],
+  "val_accuracy_no_tta": 0.7134146094322205,
+  "val_accuracy_hflip_tta": 0.7225610017776489,
+  "tta_used_on_test": true,
+  "splits_file": "splits.csv",
+  "train_minutes": 15.2,
+  "test": {
+    "accuracy": 0.7,
+    "accuracy_95ci": [
+      0.6419354838709678,
+      0.7483870967741936
+    ],
+    "macro_f1": 0.6698268222077745,
+    "per_class": {
+      "Bacterial Blight": {
+        "precision": 0.34146341463414637,
+        "recall": 0.3783783783783784,
+        "f1": 0.358974358974359,
+        "support": 37
+      },
+      "Curl Virus": {
+        "precision": 0.7692307692307693,
+        "recall": 0.9230769230769231,
+        "f1": 0.8391608391608392,
+        "support": 65
+      },
+      "Healthy Leaf": {
+        "precision": 0.75,
+        "recall": 0.631578947368421,
+        "f1": 0.6857142857142857,
+        "support": 38
+      },
+      "Herbicide Growth Damage": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333,
+        "support": 40
+      },
+      "Leaf Hopper Jassids": {
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1": 0.5555555555555556,
+        "support": 32
+      },
+      "Leaf Redding": {
+        "precision": 0.7733333333333333,
+        "recall": 0.6666666666666666,
+        "f1": 0.7160493827160493,
+        "support": 87
+      },
+      "Leaf Variegation": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5454545454545454,
+        "f1": 0.6,
+        "support": 11
+      }
+    },
+    "confusion_matrix": [
+      [
+        14,
+        7,
+        5,
+        0,
+        4,
+        7,
+        0
+      ],
+      [
+        1,
+        60,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        5,
+        24,
+        0,
+        5,
+        2,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        35,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        20,
+        7,
+        2
+      ],
+      [
+        22,
+        0,
+        2,
+        0,
+        4,
+        58,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        6
+      ]
+    ]
+  },
+  "test_predictions": [
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01309.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01312.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01314.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01319.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01355.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01367.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01371.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01375.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01378.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01385.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01387.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01388.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01398.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01403.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01420.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01421.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01429.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01430.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01436.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01437.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01446.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01447.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01455.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01456.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01464.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01471.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01472.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01479.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01480.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01483.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01521.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01525.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01534.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01537.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01541.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01553.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Bacterial_Blight/Bacterial_Blight_01557.jpg",
+      "true": "Bacterial Blight",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00235.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00244.jpg",
+      "true": "Curl Virus",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00246.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00269.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00272.jpg",
+      "true": "Curl Virus",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00274.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00296.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00297.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00310.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00311.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00316.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00329.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00332.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00343.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00350.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00351.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00360.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00368.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00371.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00376.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00383.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00389.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00402.jpg",
+      "true": "Curl Virus",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00405.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00408.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00423.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00424.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00430.jpg",
+      "true": "Curl Virus",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00433.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00435.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00441.jpg",
+      "true": "Curl Virus",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00444.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00456.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00460.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00469.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00475.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00483.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00485.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00487.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00489.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00493.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00500.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00502.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00507.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00509.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00512.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00514.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00523.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00528.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00529.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00556.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00565.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00571.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00588.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00591.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00603.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00612.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00613.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00618.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00619.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00627.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00641.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00644.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00651.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Curl_Virus/Curl_Virus_00655.jpg",
+      "true": "Curl Virus",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00662.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00667.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00682.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00690.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00700.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00703.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00707.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00708.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00713.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00714.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00718.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00735.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00738.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00757.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00768.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00774.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00777.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00784.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00788.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00789.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00791.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00801.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00810.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00811.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00813.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00822.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00827.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00828.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00830.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00833.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00835.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00839.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00856.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00860.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00874.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00895.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00902.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Healthy_Leaf/Healthy_Leaf_00912.jpg",
+      "true": "Healthy Leaf",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00932.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00935.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00946.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00952.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00968.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00969.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00971.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00976.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00988.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00990.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00995.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_00997.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01000.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01001.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01017.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01019.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01020.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01034.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01037.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01039.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01054.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01057.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01072.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01073.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01074.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01082.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01087.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01092.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01103.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01107.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01108.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01121.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01122.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01124.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01130.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01143.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01145.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01160.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01162.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Herbicide_Growth_Damage/Herbicide_Growth_Damage_01178.jpg",
+      "true": "Herbicide Growth Damage",
+      "pred": "Herbicide Growth Damage"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00006.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00036.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00037.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00040.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00055.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00066.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Curl Virus"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00067.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00073.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00106.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00107.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00110.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00111.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00112.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00115.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00121.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00128.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00134.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00135.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00138.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00139.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00146.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00147.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00149.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00152.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00154.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00155.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00166.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00167.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00182.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00185.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00216.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Hopper_Jassids/Leaf_Hopper_Jassids_00217.jpg",
+      "true": "Leaf Hopper Jassids",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01570.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01575.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01576.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01578.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01579.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01581.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01584.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01586.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01589.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01592.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01595.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01613.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01616.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01617.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01620.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01621.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01623.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01626.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01658.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01661.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01662.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01663.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01665.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01666.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01669.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01697.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01699.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01700.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01703.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01707.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01708.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01710.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01728.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01731.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01737.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01744.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01746.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01748.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01761.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01778.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01784.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01786.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01806.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01807.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01817.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01818.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01822.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01825.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01829.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01855.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01857.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01863.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01876.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01887.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01888.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01895.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01898.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01923.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01928.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01930.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01948.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01951.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01957.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01958.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01983.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01986.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01994.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_01996.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02011.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02017.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02024.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02026.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02027.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02032.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02033.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02047.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02060.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02063.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02078.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02082.jpg",
+      "true": "Leaf Redding",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02085.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02107.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02115.jpg",
+      "true": "Leaf Redding",
+      "pred": "Bacterial Blight"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02118.jpg",
+      "true": "Leaf Redding",
+      "pred": "Healthy Leaf"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02125.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02131.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Redding/Leaf_Redding_02133.jpg",
+      "true": "Leaf Redding",
+      "pred": "Leaf Redding"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01251.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01271.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01276.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01278.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01284.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01285.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01286.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Hopper Jassids"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01292.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01295.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01296.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Variegation"
+    },
+    {
+      "path": "images/Leaf_Variegation/Leaf_Variegation_01303.jpg",
+      "true": "Leaf Variegation",
+      "pred": "Leaf Hopper Jassids"
+    }
+  ]
+}

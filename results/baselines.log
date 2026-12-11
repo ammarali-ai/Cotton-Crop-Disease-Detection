@@ -1,0 +1,12 @@
+feature length: 1888
+svm {'C': 1, 'gamma': 'scale'} val 0.5793
+svm {'C': 10, 'gamma': 'scale'} val 0.6067
+svm {'C': 100, 'gamma': 'scale'} val 0.6067
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+svm TEST acc 0.6097 macro-F1 0.5334
+random_forest {'max_features': 'sqrt'} val 0.7043
+random_forest {'max_features': 0.05} val 0.7317
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+random_forest TEST acc 0.6548 macro-F1 0.6419

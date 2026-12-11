@@ -1,0 +1,8 @@
+skip results/efficientnet_b0_seed42.json
+skip results/efficientnet_b0_seed1.json
+skip results/efficientnet_b0_seed2.json
+skip results/scratch_cnn_seed42.json
+skip results/convnext_tiny_seed42.json
+skip results/convnext_tiny_seed1.json
+skip results/convnext_tiny_seed2.json
+run python3 src/train.py --arch efficientnet_b0 --img 224 --epochs 8 --lr 1e-3 --wd 1e-4 --seed 42 --splits splits_naive.csv --tag efficientnet_b0_naive_seed42

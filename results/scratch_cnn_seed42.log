@@ -1,0 +1,21 @@
+{"epoch": 1, "train_loss": 1.5420600875564243, "val_loss": 1.5725442171096802, "val_accuracy": 0.48170730471611023, "minutes": 0.8}
+{"epoch": 2, "train_loss": 1.348923683166504, "val_loss": 3.2224843502044678, "val_accuracy": 0.2896341383457184, "minutes": 1.6}
+{"epoch": 3, "train_loss": 1.393087775810905, "val_loss": 1.5205451250076294, "val_accuracy": 0.46341463923454285, "minutes": 2.5}
+{"epoch": 4, "train_loss": 1.2812554914018381, "val_loss": 1.1786428689956665, "val_accuracy": 0.6280487775802612, "minutes": 3.3}
+{"epoch": 5, "train_loss": 1.2374761752460315, "val_loss": 1.1667660474777222, "val_accuracy": 0.5243902206420898, "minutes": 4.2}
+{"epoch": 6, "train_loss": 1.2254175064356432, "val_loss": 1.513679027557373, "val_accuracy": 0.4664634168148041, "minutes": 5.0}
+{"epoch": 7, "train_loss": 1.1458846201067385, "val_loss": 1.12919020652771, "val_accuracy": 0.5701219439506531, "minutes": 5.7}
+{"epoch": 8, "train_loss": 1.0857952548109966, "val_loss": 1.1523935794830322, "val_accuracy": 0.5975610017776489, "minutes": 6.5}
+{"epoch": 9, "train_loss": 1.107897680738698, "val_loss": 0.8961541652679443, "val_accuracy": 0.6554877758026123, "minutes": 7.4}
+{"epoch": 10, "train_loss": 1.0444720244925956, "val_loss": 1.0242382287979126, "val_accuracy": 0.6310975551605225, "minutes": 8.2}
+{"epoch": 11, "train_loss": 1.0544127925582554, "val_loss": 1.1355324983596802, "val_accuracy": 0.5640243887901306, "minutes": 9.1}
+{"epoch": 12, "train_loss": 1.004427487435548, "val_loss": 0.9271655082702637, "val_accuracy": 0.6890243887901306, "minutes": 9.9}
+{"epoch": 13, "train_loss": 0.9536132669967153, "val_loss": 0.9313646554946899, "val_accuracy": 0.6310975551605225, "minutes": 10.8}
+{"epoch": 14, "train_loss": 0.9327237204365109, "val_loss": 0.7630428671836853, "val_accuracy": 0.7134146094322205, "minutes": 11.7}
+{"epoch": 15, "train_loss": 0.9080204432425292, "val_loss": 0.8091291189193726, "val_accuracy": 0.7012194991111755, "minutes": 12.4}
+{"epoch": 16, "train_loss": 0.8977587689524111, "val_loss": 0.8027323484420776, "val_accuracy": 0.6829268336296082, "minutes": 13.2}
+{"epoch": 17, "train_loss": 0.8810444046621737, "val_loss": 0.7863112688064575, "val_accuracy": 0.6859756112098694, "minutes": 14.0}
+{"epoch": 18, "train_loss": 0.8599309960137242, "val_loss": 0.8020619750022888, "val_accuracy": 0.6951219439506531, "minutes": 14.8}
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+TEST scratch_cnn_seed42 acc 0.7 macro-F1 0.6698
