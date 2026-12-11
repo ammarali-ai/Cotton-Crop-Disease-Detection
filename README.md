@@ -135,7 +135,7 @@ The data come from one field and one phone, and the test set is small (11 to 87 
 
 ## Documents and earlier version
 
-The full project report is in [`docs/Cotton_Project_Report.pdf`](docs/Cotton_Project_Report.pdf). The repository's first version (a 2024 README describing the original project) is kept unchanged at the git tag [`v1-original`](../../tree/v1-original).
+The full project report is in [`docs/Cotton_Project_Report.pdf`](docs/Cotton_Project_Report.pdf). The repository's first version (a 2024 README describing the original project) is kept unchanged on the branch [`v1-original`](../../tree/v1-original).
 
 ## Licence
 
