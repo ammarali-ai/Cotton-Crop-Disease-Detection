@@ -1,0 +1,11 @@
+# downloaded data, image caches and trained weights (recreated by run_all)
+data_raw/
+data/images/
+data/*.npy
+data/*.npz
+models/
+*.pt
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
